@@ -1,0 +1,35 @@
+{
+  "name": "school-hub-fastify",
+  "version": "1.0.0",
+  "description": "This project was bootstrapped with Fastify-CLI.",
+  "main": "app.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/**/*.test.js",
+    "start": "node --env-file-if-exists=.env node_modules/fastify-cli/cli.js start -l info app.js",
+    "dev": "node --env-file-if-exists=.env node_modules/fastify-cli/cli.js start -w -l info -P app.js",
+    "format": "prettier --write \"app.js\" \"plugins/**/*.js\" \"routes/**/*.js\" "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/autoload": "^6.0.0",
+    "@fastify/sensible": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "fastify": "^5.0.0",
+    "fastify-cli": "^8.0.3",
+    "fastify-plugin": "^6.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1",
+    "typeorm": "^1.1.3"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
